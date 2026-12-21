@@ -1,0 +1,15 @@
+{
+  "name": "testmuai-sdk-playwright-sample",
+  "private": true,
+  "description": "Sample Playwright Test project that runs on TestMu AI with @testmuai/sdk",
+  "scripts": {
+    "test": "testmuai playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "~1.57.0",
+    "@testmuai/sdk": "^0.2.0-beta.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

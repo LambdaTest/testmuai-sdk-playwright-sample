@@ -1,0 +1,10 @@
+userName: ${LT_USERNAME}
+accessKey: ${LT_ACCESS_KEY}
+buildName: playwright-sample-android
+projectName: Playwright sample
+capabilities:
+  video: true
+platforms:
+  - platformName: android
+    deviceName: "Pixel.*"
+    platformVersion: "14"
