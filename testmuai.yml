@@ -1,0 +1,11 @@
+userName: ${LT_USERNAME}
+accessKey: ${LT_ACCESS_KEY}
+buildName: playwright-sample
+projectName: Playwright sample
+capabilities:
+  video: true
+  console: true
+platforms:
+  - browserName: Chrome
+    browserVersion: latest
+    platform: Windows 11
